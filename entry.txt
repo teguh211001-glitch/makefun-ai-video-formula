@@ -1,0 +1,8 @@
+FORMULA: LOCK-3.
+TEMPLATE: '[STYLE] [CHAR] seed 1207 ref IMG1 @0.8. [ACTION]. [CAMERA]. [MOTION]. [LIGHT].' NEG: drift, jitter, extra limbs, watermark.
+FLOW: 1 SHEET. 2 IMG1 locked. 3 CHAR verbatim always. 4 Gen. 5 Frame-check. 6 Re-gen drifted. 7 Cut+sound.
+TOOLS: Midjourney --seed 1207 --sref IMG1; Kling img2vid, first frame IMG1, ref 0.8; ElevenLabs; CapCut.
+CHAR: sheet=name, species, colors, clothes, props, face.
+SOUND: 1 fixed TTS voice/character (ElevenLabs, stability 0.5, one take). SFX from one list. 1 piano loop -20 dB, same 8 bars.
+QUALITY: 9:16 1080x1920 24fps. Pixar 3D, soft warm light. Motion: slow pan/dolly only.
+MILO (orange tabby, green eyes, blue knitted scarf): S1 walks in rain, lantern unlit, wide shot. S2 lantern lights warm gold, rain turns to sparkles, close-up. S3 shares light with friends under one umbrella, group shot. Sound: soft rain, gentle piano, Milo's warm meow, same voice. Check: same cat, scarf, seed in all 3; re-gen any frame where scarf or eyes drift.
